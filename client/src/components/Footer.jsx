@@ -1,3 +1,5 @@
+import { Link } from 'react-router'
+
 function Footer(){
     return (
         <footer className="bg-white border-t border-gray-200 mt-16">
@@ -5,9 +7,9 @@ function Footer(){
                 <p className="text-gray-500 text-sm">© 2027 NotesQuiz AI</p>
 
                 <div className="flex gap-6 text-sm">
-                    <a href="/" className="text-gray-600 hover:text-indigo-600">Home</a>
-                    <a href="/dashboard" className="text-gray-600 hover:text-indigo-600">Dashboard</a>
-                    <a href="/create" className="text-gray-600 hover:text-indigo-600">Create Deck</a>
+                    <Link to="/" className="text-gray-600 hover:text-indigo-600">Home</Link>
+                    <Link to="/dashboard" className="text-gray-600 hover:text-indigo-600">Dashboard</Link>
+                    <Link to="/create" className="text-gray-600 hover:text-indigo-600">Create Deck</Link>
                 </div> 
 
                 <div className="flex gap-4 text-sm">

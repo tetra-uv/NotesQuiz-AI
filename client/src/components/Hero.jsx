@@ -1,3 +1,5 @@
+import { Link } from 'react-router'
+
 function Hero(){
     return (
         <section className="max-w-6xl mx-auto px-4 py-16 flex flex-col md:flex-row items-center gap-10">
@@ -9,11 +11,11 @@ function Hero(){
                     Paste or upload your study notes and get practice questions and
                     flashcards in seconds. See which topics need more revision.
                 </p>
-                <a
-                    href="/create"
+                <Link
+                    to="/create"
                     className="inline-block mt-6 bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700">
                     Get started
-                </a>
+                </Link>
             </div> 
 
             <div className="flex-1 w-full max-w-md bg-white border border-gray-200 rounded-xl p-6">
