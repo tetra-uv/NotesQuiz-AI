@@ -13,7 +13,7 @@ function Navbar() {
   return (
     <nav className="bg-white border-b border-gray-200">
       <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
-        <Link to="/" className="text-xl font-bold text-indigo-600">
+        <Link to="/" className="text-xl font-bold text-brand">
           NotesQuiz AI
         </Link>
 
@@ -22,14 +22,14 @@ function Navbar() {
             <Link
               key={link.label}
               to={link.href}
-              className="text-gray-600 hover:text-indigo-600 transition-colors duration-300"
+              className="text-gray-600 hover:text-brand transition-colors duration-300"
             >
               {link.label}
             </Link>
           ))}
           <Link
             to="/login"
-            className="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700"
+            className="bg-brand text-white px-4 py-2 rounded-lg hover:bg-brand-dark"
           >
             Log in
           </Link>
@@ -53,7 +53,7 @@ function Navbar() {
               key={link.label}
               to={link.href}
               onClick={() => setMenuOpen(false)}
-              className="text-gray-700 hover:text-indigo-600"
+              className="text-gray-700 hover:text-brand"
             >
               {link.label}
             </Link>
@@ -61,7 +61,7 @@ function Navbar() {
           <Link
             to="/login"
             onClick={() => setMenuOpen(false)}
-            className="bg-indigo-600 text-white px-4 py-2 rounded-lg text-center hover:bg-indigo-700"
+            className="bg-brand text-white px-4 py-2 rounded-lg text-center hover:bg-brand-dark"
           >
             Log in
           </Link>

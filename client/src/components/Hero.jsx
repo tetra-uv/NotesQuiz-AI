@@ -13,13 +13,13 @@ function Hero(){
                 </p>
                 <Link
                     to="/create"
-                    className="inline-block mt-6 bg-indigo-600 text-white px-6 py-3 rounded-lg hover:bg-indigo-700">
+                    className="inline-block mt-6 bg-brand text-white px-6 py-3 rounded-lg hover:bg-brand-dark">
                     Get started
                 </Link>
             </div> 
 
             <div className="flex-1 w-full max-w-md bg-white border border-gray-200 rounded-xl p-6">
-                <p className="text-sm text-indigo-600 font-semibold">Pipelining</p>
+                <p className="text-sm text-brand font-semibold">Pipelining</p>
                 <p className="mt-2 font-medium text-gray-900">
                     What is the main benefit of instruction pipelining?
                 </p>

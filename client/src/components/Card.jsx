@@ -10,7 +10,7 @@ function Card({ title , description , image , buttonText , buttonLink  }){
                 {buttonText && (
                 <Link
                     to={buttonLink}
-                    className="mt-4 self-center bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700"
+                    className="mt-4 self-center bg-brand text-white px-4 py-2 rounded-lg hover:bg-brand-dark"
                 >
                     {buttonText}
                 </Link>)}  

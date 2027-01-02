@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+@theme {
+  --color-brand: #0F6B6B;
+  --color-brand-dark: #0C5555;
+}
